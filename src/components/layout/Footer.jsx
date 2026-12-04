@@ -57,8 +57,10 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-6 text-white">Contact</h4>
             <ul className="flex flex-col gap-4 text-sm text-gray-300">
               <li className="flex items-start gap-3">
-                <MapPin size={18} className="text-brand-cyan shrink-0 mt-0.5" />
-                <span>Hyderabad, Telangana, India</span>
+                <a href="https://www.google.com/maps/place/ToneUp+Solutions/@17.408404,78.399009,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb97039e7b6559:0xe662d44d2a80e623!8m2!3d17.408404!4d78.401013!16s%2Fg%2F11_05d50nb?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+                  <MapPin size={18} className="text-brand-cyan shrink-0 mt-0.5" />
+                  <span>Hyderabad, Telangana, India</span>
+                </a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={18} className="text-brand-cyan shrink-0" />
