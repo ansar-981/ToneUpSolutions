@@ -101,11 +101,18 @@ export default function ContactPage() {
                   Location
                 </h3>
 
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  ToneUp Solutions
-                  <br />
-                  Hyderabad, Telangana, India
-                </p>
+<a
+  href="https://www.google.com/maps/place/ToneUp+Solutions/@17.408404,78.399009,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb97039e7b6559:0xe662d44d2a80e623!8m2!3d17.408404!4d78.401013!16s%2Fg%2F11_05d50nb?entry=ttu"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="hover:text-brand-cyan transition-colors"
+>
+  <p className="text-sm text-gray-600 leading-relaxed">
+    ToneUp Solutions
+    <br />
+    Hyderabad, Telangana, India
+  </p>
+</a>
               </div>
 
             </div>
