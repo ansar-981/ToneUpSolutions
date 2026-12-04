@@ -84,10 +84,10 @@ export default function ContactPage() {
                 </p>
 
                 <a
-                  href="mailto:toneupsolutions@gmail.com"
+                  href="mailto:info@toneupsolutions.in"
                   className="inline-block max-w-full break-all text-sm sm:text-base font-semibold text-brand-blue hover:underline"
                 >
-                  toneupsolutions@gmail.com
+                  info@toneupsolutions.in
                 </a>
               </div>
 

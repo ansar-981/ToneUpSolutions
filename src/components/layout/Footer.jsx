@@ -62,7 +62,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={18} className="text-brand-cyan shrink-0" />
-                <a href="mailto:toneupsolutions@gmail.com" className="hover:text-brand-cyan transition-colors">toneupsolutions@gmail.com</a>
+                <a href="mailto:info@toneupsolutions.in" className="hover:text-brand-cyan transition-colors">info@toneupsolutions.in</a>
               </li>
               <li className="flex items-center gap-3">
                 <MessageCircle size={18} className="text-brand-cyan shrink-0" />

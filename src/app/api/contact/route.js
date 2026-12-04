@@ -45,7 +45,7 @@ export async function POST(req) {
     // 4. Send Email via Resend
     const { data, error } = await resend.emails.send({
       from: "ToneUp Solutions Website <onboarding@resend.dev>", // Replace with your verified domain in production (e.g., enquiries@toneupsolutions.com)
-      to: [process.env.CONTACT_EMAIL || "toneupsolutions@gmail.com"],
+      to: [process.env.CONTACT_EMAIL || "info@toneupsolutions.in"],
       subject: `New Enquiry: ${cleanSubject} - ${service}`,
       html: `
         <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
